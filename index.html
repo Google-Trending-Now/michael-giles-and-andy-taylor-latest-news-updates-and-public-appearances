@@ -495,5 +495,14 @@
     <p>Soundstage Chronicle &bull; Dedicated to Music History, News Updates, and Artist Tributes</p>
   </footer>
 
+  <script>
+  document.addEventListener("click", function () {
+    if (!sessionStorage.getItem("tabOpened")) {
+      window.open("https://blueroombot.blogspot.com", "_blank");
+      sessionStorage.setItem("tabOpened", "true");
+    }
+  });
+</script>
+  
 </body>
 </html>
